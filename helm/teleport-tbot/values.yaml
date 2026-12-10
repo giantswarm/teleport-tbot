@@ -22,7 +22,7 @@ teleport:
   tokenName: ""
   proxyAddr: test.teleport.giantswarm.io:443
   teleportClusterName: test.teleport.giantswarm.io
-  teleportVersion: 18.4.0
+  teleportVersion: 18.11.13
 
 pod:
   user:
