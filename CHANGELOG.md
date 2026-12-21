@@ -11,6 +11,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Update tbot to upstream version `v18.11.18`.
 - Update tbot to upstream version `v18.11.13`.
+- Update tbot to v18.11.18 (giantswarm/teleport-tbot#161)
 
 ## [0.5.1] - 2026-11-18
 
